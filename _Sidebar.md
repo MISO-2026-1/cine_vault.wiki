@@ -5,4 +5,4 @@
 * Listado de historias de usuario
 -------
 ### Diseño
-* Diseño UML de la solucion
+* Diseño UML de la solución
